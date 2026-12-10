@@ -1,14 +1,16 @@
 class Solution {
-    public void bubbleSort(int[] arr) {
-        // code here
-        for (int i=0; i<arr.length; i++){
-            for (int j=i+1; j<arr.length; j++){
-                if (arr[j] < arr[i]){
-                    int temp = arr[i];
-                    arr[i] = arr[j];
-                    arr[j] = temp;
-                }
-            }
+  public void bubbleSort(int[] a) {
+    // code here
+    int n = a.length;
+    for (int i = 0; i < n; i++) {
+      for (int j = i + 1; j < n; j++) {
+        if (a[i] > a[j]) {
+          int temp = a[i];
+          a[i] = a[j];
+          a[j] = temp;
         }
+      }
     }
+    return;
+  }
 }

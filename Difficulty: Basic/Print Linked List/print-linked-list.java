@@ -2,23 +2,22 @@
 class Node {
     int data;
     Node next;
-    Node(int x) {
-        data = x;
+
+    Node(int val) {
+        data = val;
         next = null;
     }
-}*/
+}
+*/
 
 class Solution {
-    public ArrayList<Integer> printList(Node head) {
+    void printList(Node head) {
         // code here
-        ArrayList<Integer> list = new ArrayList<>();
-        
+        if (head == null) return;
         Node temp = head;
         while (temp != null){
-            list.add(temp.data);
+            System.out.print(temp.data + " ");
             temp = temp.next;
         }
-        
-        return list;
     }
 }
